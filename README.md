@@ -269,11 +269,11 @@
   <!-- https://github.com/jamesgeorge007/github-activity-readme -->
   <!--START_SECTION:activity-->
 
-1. ❌ Merged PR [#6](https://github.com/DenverCoder1/projectivity-plugin-minimalistic-wallpaper/pull/6) in [DenverCoder1/projectivity-plugin-minimalistic-wallpaper](https://github.com/DenverCoder1/projectivity-plugin-minimalistic-wallpaper)
-2. 💪 Opened PR [#6](https://github.com/DenverCoder1/projectivity-plugin-minimalistic-wallpaper/pull/6) in [DenverCoder1/projectivity-plugin-minimalistic-wallpaper](https://github.com/DenverCoder1/projectivity-plugin-minimalistic-wallpaper)
-3. 💪 Opened PR [#2](https://github.com/DenverCoder1/tvdash/pull/2) in [DenverCoder1/tvdash](https://github.com/DenverCoder1/tvdash)
-4. ❌ Merged PR [#1](https://github.com/DenverCoder1/tvdash/pull/1) in [DenverCoder1/tvdash](https://github.com/DenverCoder1/tvdash)
-5. 💪 Opened PR [#1](https://github.com/DenverCoder1/tvdash/pull/1) in [DenverCoder1/tvdash](https://github.com/DenverCoder1/tvdash)
+1. ❌ Merged PR [#2](https://github.com/DenverCoder1/tvdash/pull/2) in [DenverCoder1/tvdash](https://github.com/DenverCoder1/tvdash)
+2. ❌ Merged PR [#702](https://github.com/spocky/miproja1/pull/702) in [spocky/miproja1](https://github.com/spocky/miproja1)
+3. ❌ Merged PR [#6](https://github.com/DenverCoder1/projectivity-plugin-minimalistic-wallpaper/pull/6) in [DenverCoder1/projectivity-plugin-minimalistic-wallpaper](https://github.com/DenverCoder1/projectivity-plugin-minimalistic-wallpaper)
+4. 💪 Opened PR [#6](https://github.com/DenverCoder1/projectivity-plugin-minimalistic-wallpaper/pull/6) in [DenverCoder1/projectivity-plugin-minimalistic-wallpaper](https://github.com/DenverCoder1/projectivity-plugin-minimalistic-wallpaper)
+5. 💪 Opened PR [#2](https://github.com/DenverCoder1/tvdash/pull/2) in [DenverCoder1/tvdash](https://github.com/DenverCoder1/tvdash)
 <!--END_SECTION:activity-->
 
 </details>
