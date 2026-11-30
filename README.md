@@ -269,11 +269,11 @@
   <!-- https://github.com/jamesgeorge007/github-activity-readme -->
   <!--START_SECTION:activity-->
 
-1. ❌ Merged PR [#2](https://github.com/DenverCoder1/tvdash/pull/2) in [DenverCoder1/tvdash](https://github.com/DenverCoder1/tvdash)
-2. ❌ Merged PR [#702](https://github.com/spocky/miproja1/pull/702) in [spocky/miproja1](https://github.com/spocky/miproja1)
-3. ❌ Merged PR [#6](https://github.com/DenverCoder1/projectivity-plugin-minimalistic-wallpaper/pull/6) in [DenverCoder1/projectivity-plugin-minimalistic-wallpaper](https://github.com/DenverCoder1/projectivity-plugin-minimalistic-wallpaper)
-4. 💪 Opened PR [#6](https://github.com/DenverCoder1/projectivity-plugin-minimalistic-wallpaper/pull/6) in [DenverCoder1/projectivity-plugin-minimalistic-wallpaper](https://github.com/DenverCoder1/projectivity-plugin-minimalistic-wallpaper)
-5. 💪 Opened PR [#2](https://github.com/DenverCoder1/tvdash/pull/2) in [DenverCoder1/tvdash](https://github.com/DenverCoder1/tvdash)
+1. ❌ Merged PR [#11](https://github.com/DenverCoder1/projectivity-plugin-minimalistic-wallpaper/pull/11) in [DenverCoder1/projectivity-plugin-minimalistic-wallpaper](https://github.com/DenverCoder1/projectivity-plugin-minimalistic-wallpaper)
+2. 💪 Opened PR [#11](https://github.com/DenverCoder1/projectivity-plugin-minimalistic-wallpaper/pull/11) in [DenverCoder1/projectivity-plugin-minimalistic-wallpaper](https://github.com/DenverCoder1/projectivity-plugin-minimalistic-wallpaper)
+3. ❌ Merged PR [#112](https://github.com/DenverCoder1/minimalistic-wallpaper-collection/pull/112) in [DenverCoder1/minimalistic-wallpaper-collection](https://github.com/DenverCoder1/minimalistic-wallpaper-collection)
+4. 💪 Opened PR [#112](https://github.com/DenverCoder1/minimalistic-wallpaper-collection/pull/112) in [DenverCoder1/minimalistic-wallpaper-collection](https://github.com/DenverCoder1/minimalistic-wallpaper-collection)
+5. ❌ Merged PR [#10](https://github.com/DenverCoder1/projectivity-plugin-minimalistic-wallpaper/pull/10) in [DenverCoder1/projectivity-plugin-minimalistic-wallpaper](https://github.com/DenverCoder1/projectivity-plugin-minimalistic-wallpaper)
 <!--END_SECTION:activity-->
 
 </details>
