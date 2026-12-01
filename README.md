@@ -269,11 +269,11 @@
   <!-- https://github.com/jamesgeorge007/github-activity-readme -->
   <!--START_SECTION:activity-->
 
-1. ❌ Merged PR [#11](https://github.com/DenverCoder1/projectivity-plugin-minimalistic-wallpaper/pull/11) in [DenverCoder1/projectivity-plugin-minimalistic-wallpaper](https://github.com/DenverCoder1/projectivity-plugin-minimalistic-wallpaper)
-2. 💪 Opened PR [#11](https://github.com/DenverCoder1/projectivity-plugin-minimalistic-wallpaper/pull/11) in [DenverCoder1/projectivity-plugin-minimalistic-wallpaper](https://github.com/DenverCoder1/projectivity-plugin-minimalistic-wallpaper)
-3. ❌ Merged PR [#112](https://github.com/DenverCoder1/minimalistic-wallpaper-collection/pull/112) in [DenverCoder1/minimalistic-wallpaper-collection](https://github.com/DenverCoder1/minimalistic-wallpaper-collection)
-4. 💪 Opened PR [#112](https://github.com/DenverCoder1/minimalistic-wallpaper-collection/pull/112) in [DenverCoder1/minimalistic-wallpaper-collection](https://github.com/DenverCoder1/minimalistic-wallpaper-collection)
-5. ❌ Merged PR [#10](https://github.com/DenverCoder1/projectivity-plugin-minimalistic-wallpaper/pull/10) in [DenverCoder1/projectivity-plugin-minimalistic-wallpaper](https://github.com/DenverCoder1/projectivity-plugin-minimalistic-wallpaper)
+1. ❌ Merged PR [#113](https://github.com/DenverCoder1/minimalistic-wallpaper-collection/pull/113) in [DenverCoder1/minimalistic-wallpaper-collection](https://github.com/DenverCoder1/minimalistic-wallpaper-collection)
+2. ❗️ Closed issue [#107](https://github.com/DenverCoder1/minimalistic-wallpaper-collection/issues/107) in [DenverCoder1/minimalistic-wallpaper-collection](https://github.com/DenverCoder1/minimalistic-wallpaper-collection)
+3. 💪 Opened PR [#113](https://github.com/DenverCoder1/minimalistic-wallpaper-collection/pull/113) in [DenverCoder1/minimalistic-wallpaper-collection](https://github.com/DenverCoder1/minimalistic-wallpaper-collection)
+4. 🗣 Commented on [#99](https://github.com/DenverCoder1/minimalistic-wallpaper-collection/issues/99) in [DenverCoder1/minimalistic-wallpaper-collection](https://github.com/DenverCoder1/minimalistic-wallpaper-collection)
+5. ❌ Merged PR [#11](https://github.com/DenverCoder1/projectivity-plugin-minimalistic-wallpaper/pull/11) in [DenverCoder1/projectivity-plugin-minimalistic-wallpaper](https://github.com/DenverCoder1/projectivity-plugin-minimalistic-wallpaper)
 <!--END_SECTION:activity-->
 
 </details>
