@@ -22,7 +22,6 @@ jobs:
         with:
           options: user=${{ github.repository_owner }}&theme=monokai-metallian&disable_animations=true
           path: profile/streak.svg
-          token: ${{ secrets.STREAK_STATS_TOKEN }}
 
       - name: Commit streak stats
         run: |
