@@ -268,11 +268,11 @@
   <!-- https://github.com/jamesgeorge007/github-activity-readme -->
   <!--START_SECTION:activity-->
 
-1. 🗣 Commented on [#147](https://github.com/DenverCoder1/table2ascii/issues/147) in [DenverCoder1/table2ascii](https://github.com/DenverCoder1/table2ascii)
-2. ❌ Merged PR [#3](https://github.com/DenverCoderOne/JackboxUtility/pull/3) in [DenverCoderOne/JackboxUtility](https://github.com/DenverCoderOne/JackboxUtility)
-3. 💪 Opened PR [#3](https://github.com/DenverCoderOne/JackboxUtility/pull/3) in [DenverCoderOne/JackboxUtility](https://github.com/DenverCoderOne/JackboxUtility)
-4. ❌ Merged PR [#2](https://github.com/DenverCoderOne/JackboxUtility/pull/2) in [DenverCoderOne/JackboxUtility](https://github.com/DenverCoderOne/JackboxUtility)
-5. 💪 Opened PR [#2](https://github.com/DenverCoderOne/JackboxUtility/pull/2) in [DenverCoderOne/JackboxUtility](https://github.com/DenverCoderOne/JackboxUtility)
+1. 🗣 Commented on [#108](https://github.com/DenverCoder1/table2ascii/issues/108) in [DenverCoder1/table2ascii](https://github.com/DenverCoder1/table2ascii)
+2. ❗️ Closed issue [#108](https://github.com/DenverCoder1/table2ascii/issues/108) in [DenverCoder1/table2ascii](https://github.com/DenverCoder1/table2ascii)
+3. ❌ Closed PR [#136](https://github.com/DenverCoder1/table2ascii/pull/136) in [DenverCoder1/table2ascii](https://github.com/DenverCoder1/table2ascii)
+4. ❌ Closed PR [#135](https://github.com/DenverCoder1/table2ascii/pull/135) in [DenverCoder1/table2ascii](https://github.com/DenverCoder1/table2ascii)
+5. 💪 Opened PR [#149](https://github.com/DenverCoder1/table2ascii/pull/149) in [DenverCoder1/table2ascii](https://github.com/DenverCoder1/table2ascii)
 <!--END_SECTION:activity-->
 
 </details>
